@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aloo's Castle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="components.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>🅰👢😀😀'💲 🌜🅰💲🍄👢𝓔</h1>
+      <p class="site-sub">Welcome to my cozy corner of the web!</p>
+    </div>
+  </header>
+
+  <!-- Nav -->
+  <nav class="nav-menu" aria-label="Main navigation">
+    <div class="menu-icon">☰</div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="index.html">Index</a></li>
+    </ul>
+  </nav>
+  
+  <main class="container">
+    <section class="grid">
+      <!-- Card 1: NekoWeb -->
+      <article class="card">
+        <a class="img-btn" href="https://nekoweb.org/" target="_blank" aria-label="Go to NekoWeb">
+          <img
+            src="https://nekoweb.org/assets/buttons/button5.gif"
+            alt="NekoWeb button"
+          >
+        </a>
+      </article>
+
+      <!-- Card 2: Lejlart Apple -->
+      <article class="card">
+        <a class="img-btn" href="https://www.lejlart.com/apple.html" target="_blank" aria-label="Go to Lejlart Apple Page">
+          <img
+            src="https://www.lejlart.com/flist/ad_skullsprinkles.gif"
+            alt="Lejlart Apple link button"
+          >
+        </a>
+      </article>
+
+      <!-- Card 3: Back button -->
+      <article class="card">
+        <a class="img-btn" href="index.html" aria-label="Go back">
+          <div class="responsive-img-container">
+            <img 
+              src="https://media.giphy.com/media/f6PvtI3nkIQrTTzbSd/giphy.gif" 
+              alt="Home GIF"
+              loading="lazy"
+            >
+          </div>
+        </a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year"></span> Aloo's Castle - All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aloo's Castle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap" rel="stylesheet">
+  <!--<link rel="stylesheet" href="base.css">-->
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="components.css">
+</head>
+
+<body>
+  <!-- Nav -->
+  <nav class="nav-menu" aria-label="Main navigation">
+    <div class="menu-icon">☰</div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="index.html">Index</a></li>
+      <li>
+        <a class="img-btn" href="https://nekoweb.org/" target="_blank" aria-label="Go to NekoWeb">
+          <img
+            src="https://nekoweb.org/assets/buttons/button5.gif"
+            alt="NekoWeb button"
+          >
+        </a>
+      </li>
+      <li>
+        <a class="img-btn" href="https://www.lejlart.com/apple.html" target="_blank" aria-label="Go to Lejlart Apple Page">
+          <img
+            src="https://www.lejlart.com/flist/ad_skullsprinkles.gif"
+            alt="Lejlart Apple link button"
+          >
+        </a>
+      </li>
+    </ul>
+  </nav> 
+
+  <div class="container">
+    <header class="site-header">
+      <h1 class="site-title">A👢😀😀'💲 🌜A💲🍄👢𝓔</h1>
+      <p class="site-sub">Welcome to my cozy corner of the web!</p>
+    </header>
+
+    <main>
+      <article class="card">
+        <div class="card-body">
+          <h2 class="card-title">Enter the Castle 🏰</h2>
+          <p class="card-text">
+            A personal space for thoughts, creations, and collections.
+          </p>
+          <a href="home.html" class="btn" aria-label="Enter the castle">
+            Enter the Castle
+          </a>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <small>&copy; <span id="year"></span> Aloo's Castle - All rights reserved.</small>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

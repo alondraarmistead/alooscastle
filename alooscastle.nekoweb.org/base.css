@@ -1,0 +1,137 @@
+/*This Base CSS Sheet should only contain the following:
+  -CSS variables
+  -Base resets
+  -Typography
+  -Utility classes
+  -Accessibility styles
+  */
+/* ---- CSS Variables ---- */
+:root {
+  /* Primary Colors - Vibrant magenta with better contrast */
+  --accent: #e91e8c;
+  --accent-dark: #c21771;
+  --accent-light: #ff4da6;
+  
+  /* Background Colors - Softer, warmer tones */
+  --bg-light: #fdfbfc;
+  --bg-surface: #f8f5f7;
+  
+  /* Text Colors - Improved readability */
+  --text: #1a1a1a;
+  --text-secondary: #4a4a4a;
+  --muted: #737373;
+  
+  /* Card/Component Colors - Better harmony with accent */
+  --card-bg: #ffffff;
+  --card-accent: #9e1b68;
+  
+  /* Borders & Dividers */
+  --border: #e8e3e6;
+  --border-hover: #d4cdd2;
+  
+  /* Spacing & Layout */
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-lg: 16px;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.06), 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.08), 0 12px 32px rgba(0, 0, 0, 0.12);
+  --gap: 1rem;
+  --container-max: 1200px;
+  
+  /* Transitions */
+  --transition: 0.2s ease-in-out;
+}
+
+/* ---- Base Reset ---- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: "MedievalSharp", cursive, system-ui, sans-serif;
+  color: var(--text);
+  line-height: 1.6;
+  
+  /* Background image - adjust path as needed */
+  background-image: url("../assets/wallhaven-o39mo5.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-color: var(--bg-light); /* Fallback color */
+  
+  /* Layout */
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---- Typography ---- */
+h1, h2, h3, h4, h5, h6 {
+  margin: 0 0 1rem 0;
+  line-height: 1.2;
+  font-weight: 400;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+h3 {
+  font-size: clamp(1.25rem, 3vw, 2rem);
+}
+
+p {
+  margin: 0 0 1rem 0;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* ---- Utility Classes ---- */
+.muted {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.medievalsharp-regular {
+  font-family: "MedievalSharp", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
